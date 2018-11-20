@@ -24,8 +24,8 @@
 ### Assignment_model
  - name
  - expected_src_file_list
- - deductions
- - deductions_extra
+ - deduction_list
+ - deduction_list_extra
 
 ### Deduction_model
  - add_point
@@ -33,12 +33,16 @@
  - created_by
  - created_timestamp
 
+### Gradingresult_model
+ - graded_by
+ - timestamp
+ - feedback_text
+ - score
+
 ### Submission_model
  - from_assignment
  - version_num
- - feedback_human_text
- - feedback_machine_text
- - score_machine
- - score_final
+ - result_human
+ - result_machine
  - submit_timestamp
  
