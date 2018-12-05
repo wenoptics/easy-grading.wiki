@@ -12,7 +12,7 @@ General step could be, 1) starting prototyping the frontend page/components as s
 
 or follow this documentation on [Views](https://www.codeigniter.com/user_guide/general/views.html).
 
-## Front-end how to start
+## Front-end How to start
 The Front-end part depends on Webpack, Bootstrap.
 
 
