@@ -12,6 +12,12 @@ General step could be, 1) starting prototyping the frontend page/components as s
 
 or follow this documentation on [Views](https://www.codeigniter.com/user_guide/general/views.html).
 
+## Front-end how to start
+The Front-end part depends on Webpack, Bootstrap.
+1 npm i
+2 npm run build
+  watch option: npm run watch
+
 ## Back-end Dev General Practice
 
 todo. 
