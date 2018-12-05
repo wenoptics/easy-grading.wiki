@@ -14,8 +14,12 @@ or follow this documentation on [Views](https://www.codeigniter.com/user_guide/g
 
 ## Front-end how to start
 The Front-end part depends on Webpack, Bootstrap.
-1 npm i
-2 npm run build
+
+
+1 `npm i`
+
+
+2 `npm run build`
   watch option: npm run watch
 
 ## Back-end Dev General Practice
